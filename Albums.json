@@ -5866,6 +5866,55 @@
           ]
         }
       ]
+    },
+    {
+      "artist_id": 249,
+      "name": "Boy Pablo",
+      "albums": [
+        {
+          "album_id": 351,
+          "title": "Soy Pablo",
+          "year": 2018,
+          "rating": "perfect",
+          "tags": [
+            "bedroom pop",
+            "indie pop",
+            "indie rock",
+            "jangle pop",
+            "surf rock",
+            "psychedelic pop"
+          ]
+        },
+        {
+          "album_id": 353,
+          "title": "Wachito Rico",
+          "year": 2020,
+          "rating": "perfect",
+          "tags": [
+            "Indie Pop",
+            "Indie Rock",
+            "jangle pop"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 250,
+      "name": "Παύλος Παυλίδης (Pavlos Pavlidis)",
+      "albums": [
+        {
+          "album_id": 352,
+          "title": "Πανσέληνος",
+          "year": 2026,
+          "rating": "perfect",
+          "tags": [
+            "Alternative Rock",
+            "Indie Rock",
+            "Greek Rock",
+            "Greece"
+          ]
+        }
+      ]
     }
   ]
 }
