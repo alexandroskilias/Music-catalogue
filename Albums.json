@@ -5864,6 +5864,27 @@
             "blues",
             "OOTW"
           ]
+        },
+        {
+          "album_id": 356,
+          "title": "To Let A Good Thing Die",
+          "year": 2020,
+          "rating": "perfect",
+          "tags": [
+            "Funk",
+            "Neo Soul",
+            "Soul-Jazz"
+          ]
+        },
+        {
+          "album_id": 357,
+          "title": "Columbo",
+          "year": 2023,
+          "rating": "perfect",
+          "tags": [
+            "Neo Soul",
+            "Soul-Jazz"
+          ]
         }
       ]
     },
@@ -5912,6 +5933,46 @@
             "Indie Rock",
             "Greek Rock",
             "Greece"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 251,
+      "name": "Volen Sentir",
+      "albums": [
+        {
+          "album_id": 354,
+          "title": "The Book Of Wisdom",
+          "year": 2026,
+          "rating": "perfect",
+          "tags": [
+            "Deep House",
+            "Progressive House",
+            "Downtempo"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 252,
+      "name": "Jenasi",
+      "albums": [
+        {
+          "album_id": 355,
+          "title": "Wail Street",
+          "year": 2022,
+          "rating": "bad",
+          "tags": [
+            "electronic",
+            "breakbeat",
+            "breaks",
+            "dark electro",
+            "ebm",
+            "electro",
+            "electropunk",
+            "hard techno",
+            "techno"
           ]
         }
       ]
