@@ -5976,6 +5976,74 @@
           ]
         }
       ]
+    },
+    {
+      "artist_id": 253,
+      "name": "Works Of Intent",
+      "albums": [
+        {
+          "album_id": 358,
+          "title": "Richer Sound",
+          "year": 2023,
+          "rating": "good",
+          "tags": [
+            "electronic",
+            "melodic Techno"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 254,
+      "name": "Twoface",
+      "albums": [
+        {
+          "album_id": 359,
+          "title": "Sounds Of A Rude World",
+          "year": 2003,
+          "rating": "perfect",
+          "tags": [
+            "Indie Rock"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 255,
+      "name": "Moss Velveta",
+      "albums": [
+        {
+          "album_id": 360,
+          "title": "No Basis",
+          "year": 2023,
+          "rating": "perfect",
+          "tags": [
+            "Electronic",
+            "idm",
+            "synthwave",
+            "Paris",
+            "France"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 256,
+      "name": "BROKINPAPER",
+      "albums": [
+        {
+          "album_id": 361,
+          "title": "Neo Brut",
+          "year": 2020,
+          "rating": "good",
+          "tags": [
+            "Electronic",
+            "Electro",
+            "Synthwave",
+            "New York"
+          ]
+        }
+      ]
     }
   ]
 }
