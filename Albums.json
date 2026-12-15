@@ -2895,6 +2895,18 @@
             "Leftfield",
             "UK"
           ]
+        },
+        {
+          "album_id": 365,
+          "title": "Steep Stims II",
+          "year": 2026,
+          "rating": "bad",
+          "tags": [
+            "Experimental",
+            "Ambient",
+            "Neo-Classical",
+            "IDM"
+          ]
         }
       ]
     },
@@ -6041,6 +6053,52 @@
             "Electro",
             "Synthwave",
             "New York"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 257,
+      "name": "Royce Wood Junior",
+      "albums": [
+        {
+          "album_id": 362,
+          "title": "The Ashen Tang",
+          "year": 2015,
+          "rating": "perfect",
+          "tags": [
+            "Jazzy Hip-Hop",
+            "Contemporary R&B",
+            "OOTW"
+          ]
+        },
+        {
+          "album_id": 363,
+          "title": "No Two Blue Ticks",
+          "year": 2021,
+          "rating": "perfect",
+          "tags": [
+            "Soul",
+            "Psychedelic",
+            "Contemporary R&B"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 258,
+      "name": "Jade Cicada",
+      "albums": [
+        {
+          "album_id": 364,
+          "title": "Pressure Gamut",
+          "year": 2023,
+          "rating": "good",
+          "tags": [
+            "Electronic",
+            "Glitch",
+            "Trip Hop",
+            "Abstract"
           ]
         }
       ]
