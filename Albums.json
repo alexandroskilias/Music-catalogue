@@ -6082,6 +6082,17 @@
             "Psychedelic",
             "Contemporary R&B"
           ]
+        },
+        {
+          "album_id": 367,
+          "title": "Two Ticks Loose Bits",
+          "year": 2022,
+          "rating": "perfect",
+          "tags": [
+            "Soul",
+            "Psychedelic",
+            "Contemporary R&B"
+          ]
         }
       ]
     },
@@ -6099,6 +6110,23 @@
             "Glitch",
             "Trip Hop",
             "Abstract"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 259,
+      "name": "diskJokke",
+      "albums": [
+        {
+          "album_id": 366,
+          "title": "Staying In",
+          "year": 2007,
+          "rating": "perfect",
+          "tags": [
+            "House",
+            "Deep House",
+            "Disco"
           ]
         }
       ]
