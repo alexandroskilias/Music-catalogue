@@ -6130,6 +6130,64 @@
           ]
         }
       ]
+    },
+    {
+      "artist_id": 260,
+      "name": "Muse",
+      "albums": [
+        {
+          "album_id": 368,
+          "title": "The Resistance",
+          "year": 2009,
+          "rating": "perfect",
+          "tags": [
+            "Alternative Rock",
+            "Art Rock",
+            "Prog Rock",
+            "Symphonic Rock",
+            "Space Rock"
+          ]
+        },
+        {
+          "album_id": 369,
+          "title": "Absolution",
+          "year": 2003,
+          "rating": "perfect",
+          "tags": [
+            "Alternative Rock"
+          ]
+        },
+        {
+          "album_id": 370,
+          "title": "Origin Of Symmetry",
+          "year": 2001,
+          "rating": "perfect",
+          "tags": [
+            "Alternative Rock"
+          ]
+        },
+        {
+          "album_id": 371,
+          "title": "Drones",
+          "year": 2015,
+          "rating": "perfect",
+          "tags": [
+            "Indie Rock",
+            "Alternative Rock"
+          ]
+        },
+        {
+          "album_id": 372,
+          "title": "Black Holes & Revelations",
+          "year": 2006,
+          "rating": "perfect",
+          "tags": [
+            "Alternative Rock",
+            "Space Rock",
+            "Prog Rock"
+          ]
+        }
+      ]
     }
   ]
 }
