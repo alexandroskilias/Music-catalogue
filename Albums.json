@@ -6186,6 +6186,17 @@
             "Space Rock",
             "Prog Rock"
           ]
+        },
+        {
+          "album_id": 375,
+          "title": "The 2nd Law",
+          "year": 2012,
+          "rating": "perfect",
+          "tags": [
+            "Art Rock",
+            "Prog Rock",
+            "Symphonic Rock"
+          ]
         }
       ]
     },
@@ -6203,6 +6214,22 @@
             "arabic jazz",
             "afro tarab",
             "contemporary jazz"
+          ]
+        }
+      ]
+    },
+    {
+      "artist_id": 262,
+      "name": "Sciahri",
+      "albums": [
+        {
+          "album_id": 374,
+          "title": "Moonwake",
+          "year": 2026,
+          "rating": "bad",
+          "tags": [
+            "Techno",
+            "Hypnotic Techno"
           ]
         }
       ]
